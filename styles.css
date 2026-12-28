@@ -144,7 +144,7 @@ h1,h2,h3,.wordmark,.footer-wordmark{font-family:'Syne',sans-serif}
 }
 @media(max-width:560px){
  .hero h1{font-size:15vw}
- .hero h1 .outline{-webkit-text-stroke:1.5px var(--paper);line-height:1.15}
+ .hero h1 .outline{-webkit-text-stroke:1.5px var(--paper);line-height:1.15;font-size:.44em;letter-spacing:0}
  .menu-grid,.fav-grid{grid-template-columns:1fr}
  .strip-grid{grid-template-columns:1fr}
  .hero{padding-top:2.2rem}
