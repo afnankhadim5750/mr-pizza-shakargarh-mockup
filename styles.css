@@ -23,9 +23,9 @@ h1,h2,h3,.wordmark,.footer-wordmark{font-family:'Syne',sans-serif}
 /* hero poster */
 .hero{background:var(--plum);padding:3.2rem 0 0}
 .hero-kicker{display:inline-block;border:2px solid var(--lime);color:var(--lime);font-weight:800;letter-spacing:.14em;text-transform:uppercase;font-size:.78rem;padding:.45rem .9rem;border-radius:999px;margin-bottom:1.4rem}
-.hero h1{font-size:clamp(3.4rem,13.5vw,11.5rem);font-weight:800;line-height:.92;letter-spacing:-.01em;text-transform:uppercase}
+.hero h1{font-size:clamp(3rem,9.5vw,9rem);font-weight:800;line-height:.95;letter-spacing:-.01em;text-transform:uppercase}
 .hero h1 span{display:block}
-.hero h1 .outline{color:transparent;-webkit-text-stroke:3px var(--paper)}
+.hero h1 .outline{color:transparent;-webkit-text-stroke:3px var(--paper);font-size:.58em;letter-spacing:.02em;margin-top:.12em}
 .hero-row{display:flex;flex-wrap:wrap;gap:1.6rem;align-items:flex-end;justify-content:space-between;margin:2rem 0 2.6rem}
 .hero-lede{max-width:620px;font-size:1.14rem;color:#e9e0f2}
 .hero-lede strong{color:var(--lime)}
